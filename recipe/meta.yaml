@@ -1,5 +1,5 @@
 {% set name = "aws-session-manager-plugin" %}
-{% set version = "1.2.896.0" %}
+{% set version = "1.2.936.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/{{ name.replace("-", "/", 1) }}/archive/refs/tags/{{ version }}.tar.gz
-  sha256: c44bcbd15736a63d513cc1c1d967f67641bd43bd9bc59f22f4c0e4af222b2afa
+  sha256: f0e677bc0d84e049dfe0c278964b48c22d3246e3e80984a5eca933ccb148f227
   patches:
     - makefile-1.2.463.0.patch
 
